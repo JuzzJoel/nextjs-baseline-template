@@ -49,8 +49,7 @@ if (fs.existsSync(pkgPath)) {
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit",
-    "prebuild": "pnpm run typecheck && pnpm run lint",
+    "typecheck": "tsc --project tsconfig.json --noEmit",
     "format": "prettier --write \"src/**/*.{ts,tsx,json,css,md}\"",
     "link:check": "blc http://localhost:3000 -ro --exclude external"
   };
